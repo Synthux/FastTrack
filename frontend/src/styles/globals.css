@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-primary-50: #eff6ff;
+  --color-primary-100: #dbeafe;
+  --color-primary-200: #bfdbfe;
+  --color-primary-300: #93c5fd;
+  --color-primary-400: #60a5fa;
+  --color-primary-500: #3b82f6;
+  --color-primary-600: #0c4a9e;
+  --color-primary-700: #093b7a;
+  --color-primary-800: #072d5f;
+  --color-primary-900: #051e42;
+  --color-primary-950: #030f24;
+
+  --color-accent-50: #fff7ed;
+  --color-accent-100: #ffedd5;
+  --color-accent-200: #fed7aa;
+  --color-accent-300: #fdba74;
+  --color-accent-400: #fb923c;
+  --color-accent-500: #f97316;
+  --color-accent-600: #ea580c;
+  --color-accent-700: #c2410c;
+  --color-accent-800: #9a3412;
+  --color-accent-900: #7c2d12;
+  --color-accent-950: #431407;
+  
+  /* Spacing */
+  --spacing-page: 1.5rem;
+  
+  /* Border radius */
+  --radius-lg: 0.75rem;
+  --radius-md: 0.5rem;
+  --radius-sm: 0.25rem;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  h1 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 2.5rem;
+  }
+
+  h2 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 1.875rem;
+    font-weight: 700;
+    line-height: 2.25rem;
+  }
+
+  h3 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 1.5rem;
+    font-weight: 600;
+    line-height: 2rem;
+  }
+
+  h4 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.75rem;
+  }
+
+  h5 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 1.125rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+  }
+
+  h6 {
+    @apply scroll-m-20 tracking-tight;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.5rem;
+  }
+
+  p {
+    line-height: 1.75rem;
+  }
+
+  a {
+    @apply underline-offset-4 hover:underline;
+  }
+
+  blockquote {
+    @apply mt-6 border-l-2 pl-6 italic;
+  }
+
+  code {
+    @apply relative rounded bg-muted px-[0.3rem] py-[0.2rem] font-mono;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  table {
+    @apply w-full;
+  }
+
+  tr {
+    @apply m-0 border-t p-0 even:bg-muted;
+  }
+
+  th {
+    @apply border px-4 py-2 text-left;
+    font-weight: 700;
+  }
+
+  td {
+    @apply border px-4 py-2 text-left;
+  }
+}
