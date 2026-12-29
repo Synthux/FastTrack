@@ -17,7 +17,7 @@ const pool = new Pool({
     user: 'postgres',
     host: 'localhost',
     database: 'fasttrack',
-    password: 'aliD9245',
+    password: process.env.PGPASSWORD,
     port: 5432,
 });
 
